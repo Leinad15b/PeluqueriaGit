@@ -1,0 +1,316 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\editariusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:editariusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\anyadirprofesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:anyadirprofesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\anyadirservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:anyadirservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\edicionservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:edicionservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\anyadirgrupos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:anyadirgrupos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\eleccionanyadirtipousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:eleccionanyadirtipousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\eliminarservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:eliminarservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\anyadiradministradores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:anyadiradministradores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|d:\\interficies\\proyectopeluqueria\\peluqueria\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|D:\\Interficies\\proyectoPeluqueria\\peluqueria\\gestionservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D01D4E65-716E-47D9-AC08-4908478B6448}|peluqueria.csproj|solutionrelative:gestionservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditariUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EditariUsuarios.cs",
+              "RelativeDocumentMoniker": "EditariUsuarios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EditariUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EditariUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:18:08.938Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnyadirGrupos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirGrupos.cs",
+              "RelativeDocumentMoniker": "AnyadirGrupos.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirGrupos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AnyadirGrupos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:17:42.905Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EleccionAnyadirTipoUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EleccionAnyadirTipoUsuarios.cs",
+              "RelativeDocumentMoniker": "EleccionAnyadirTipoUsuarios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EleccionAnyadirTipoUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EleccionAnyadirTipoUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:04:24.415Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Clientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.cs",
+              "RelativeDocumentMoniker": "Clientes.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Clientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:34:33.248Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EdicionServicios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EdicionServicios.cs",
+              "RelativeDocumentMoniker": "EdicionServicios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EdicionServicios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EdicionServicios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:13:01.941Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnyadirProfesor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirProfesor.cs",
+              "RelativeDocumentMoniker": "AnyadirProfesor.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirProfesor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AnyadirProfesor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:49:01.308Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnyadirServicios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirServicios.cs",
+              "RelativeDocumentMoniker": "AnyadirServicios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirServicios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AnyadirServicios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:54:52.847Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EliminarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EliminarUsuario.cs",
+              "RelativeDocumentMoniker": "EliminarUsuario.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EliminarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EliminarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:12:32.877Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EliminarServicios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EliminarServicios.cs",
+              "RelativeDocumentMoniker": "EliminarServicios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\EliminarServicios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EliminarServicios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T11:31:56.321Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AnyadirAdministradores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirAdministradores.cs",
+              "RelativeDocumentMoniker": "AnyadirAdministradores.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\AnyadirAdministradores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AnyadirAdministradores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:49:08.067Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Usuarios.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Usuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Usuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:19:17.568Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Login.cs",
+              "RelativeToolTip": "Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:32:42.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Clientes.Designer.cs",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.Designer.cs",
+              "RelativeDocumentMoniker": "Clientes.Designer.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.Designer.cs",
+              "RelativeToolTip": "Clientes.Designer.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAYwC4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:56:35.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.cs",
+              "RelativeDocumentMoniker": "Clientes.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Clientes.cs",
+              "RelativeToolTip": "Clientes.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:42:36.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "E:\\Interficies\\proyectoPeluqueria\\peluqueria\\Login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:39:05.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Inicio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Inicio.cs",
+              "RelativeDocumentMoniker": "Inicio.cs",
+              "ToolTip": "E:\\Interficies\\proyectoPeluqueria\\peluqueria\\Inicio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:32:58.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Inicio.cs",
+              "RelativeDocumentMoniker": "Inicio.cs",
+              "ToolTip": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\Inicio.cs",
+              "RelativeToolTip": "Inicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:35:24.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GestionServicios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Interficies\\proyectoPeluqueria\\peluqueria\\GestionServicios.cs",
+              "RelativeDocumentMoniker": "GestionServicios.cs",
+              "ToolTip": "E:\\Interficies\\proyectoPeluqueria\\peluqueria\\GestionServicios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T10:18:33.435Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AnyadirAdministradores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnyadirCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnyadirGrupos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnyadirProfesor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditarClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditarUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EleccionAnyadirTipoUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EliminarClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EliminarUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Inicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GestionServicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnyadirServicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EdicionServicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EliminarServicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="mainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
